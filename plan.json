@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "current_feature": "setup-boot-flow",
+  "features": [
+    {
+      "id": "setup-boot-flow",
+      "title": "Initial boot/setup flow with navigation between steps",
+      "status": "done",
+      "acceptance": [
+        "User can progress through setup steps 1, 2, and 3",
+        "Step 3 (permissions) is optional and doesn't block navigation",
+        "UI provides navigation controls between setup steps"
+      ],
+      "implementation": [
+        "src/components/SetupStepper.tsx",
+        "src/pages/SetupPage.tsx"
+      ],
+      "tests": [
+        "tests/setup/stepper.test.tsx"
+      ]
+    }
+  ]
+}
